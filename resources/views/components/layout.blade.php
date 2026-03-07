@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>{{ config('app.name', 'EasyPay') }}</title>
+        <title>EasyPay</title>
 
         @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
             @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -16,34 +16,34 @@
     </head>
     <body >
         <header class="flex flex-col items-center bg-[#438fff] rounded-b-[45px]">
-            <nav class="py-2 w-full flex items-center justify-around"
+            <nav class="flex items-center justify-around w-full py-2"
                 role="navigation" aria-label="Navegación principal">
                 <a href="" aria-label="Ir al inicio">
                 <img src="{{ asset('image/logo.png') }}" alt="Cargatel Logo" width="160"
                     height="160" />
             </a>
             <button id="toggle" aria-label="Abrir menú de navegación"
-                class="focus:outline-none text-primary p-2 md:hidden">
+                class="p-2 focus:outline-none text-primary md:hidden">
                 <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor"
                     class="bi bi-list" viewBox="0 0 16 16">
                     <path fill-rule="evenodd"
                         d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
                 </svg>
             </button>
-            <ul class="hidden absolute top-full w-full flex-col items-center bg-neutral-50 rounded-4xl mt-4 py-6 gap-6 md:static md:flex md:flex-row md:bg-transparent md:w-auto md:py-0 md:gap-8 md:mt-0"
+            <ul class="absolute flex-col items-center hidden w-full gap-6 py-6 mt-4 top-full bg-neutral-50 rounded-4xl md:static md:flex md:flex-row md:bg-transparent md:w-auto md:py-0 md:gap-8 md:mt-0"
                 id="menu" aria-label="Menú de navegación">
                 <li>
-                    <a href="#nosotros" class="font-semibold text-base">
+                    <a href="#nosotros" class="text-base font-semibold">
                         Sobre nosotros
                     </a>
                 </li>
                 <li>
-                    <a href="#aplicacion" class="font-semibold text-base">
+                    <a href="#aplicacion" class="text-base font-semibold">
                         Aplicacion
                     </a>
                 </li>
                 <li>
-                    <a href="#registro" class="font-semibold text-base">
+                    <a href="#registro" class="text-base font-semibold">
                         Registrate
                     </a>
                 </li>
